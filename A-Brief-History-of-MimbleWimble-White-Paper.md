@@ -8,11 +8,11 @@ A few days later, **[Ignotus Peverell](https://github.com/ignopeverell)** (name 
 
 And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** posted a technical [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) to MimbleWimble and Grin on Github. 
 
-Since then, Grin has grown into a working blockchain developed by various members of the community, and after several stages of development, will launch **Jan. 2019**.  
+They built the code and launched the coin. However, Grin's tokenomics were a complete disaster being set at 1 coin every minute to infinity. So a new coin had to be forked, EPIC.
 
-That's the interesting story of MimbleWimble/Grin white paper. Here are the three parts of them:
+That's the interesting story of MimbleWimble white papers. Here are the four parts of them:
 
 - [[The MimbleWimble Whitepaper|MimbleWimble-Origin]]
 - [Andrew Poelstra's Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
 - [Grin & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
-
+- [Epic Cash Whitepaper](https://epic.tech/whitepaper/)

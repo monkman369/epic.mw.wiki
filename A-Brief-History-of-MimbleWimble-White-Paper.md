@@ -4,7 +4,7 @@ Tom's white paper "Mimblewimble" (a tongue-tying curse used in "[The Deathly Hal
 
 In **Oct. 2016**, **[Andrew Poelstra](https://www.linkedin.com/in/andrew-poelstra-958a75106)**, a mathematician at Blockstream, wrote a [precise paper](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf), made precise Tom's original idea, and added further scaling improvements on it.
 
-A few days later, **[Ignotus Peverell](https://github.com/ignopeverell)** (name also came from "Harry Potter", the original owner of the invisibility cloak, if you know the Harry Potter characters) started a Github project called **Grin** (Yes! This project.), and began turning the MimbleWimble paper into something real.
+A few days later, **[Ignotus Peverell](https://github.com/ignopeverell)** (name also came from "Harry Potter", the original owner of the invisibility cloak, if you know the Harry Potter characters) started a Github project called **Grin**, and began turning the MimbleWimble paper into something real.
 
 And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** posted a technical [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) to MimbleWimble and Grin on Github. 
 
